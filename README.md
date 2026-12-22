@@ -129,6 +129,6 @@ Defaults can be specified: `${VAR:-default_value}`
 
 ## License
 
-Non-Commercial License — Copyright (c) 2026 PUT Request
+Custom source-available license with strict Claude/Anthropic exclusion — Copyright (c) 2026 PUT Request. See [LICENSE](LICENSE).
 
 You may use Styx as a pipeline, tool, or component in closed-source commercial workflows. **You may not sell Styx, offer it as a SaaS service, or redistribute it as a standalone product.** For commercial licensing inquiries, contact: PUT@fmhy
